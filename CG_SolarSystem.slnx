@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CG_SolarSystem/CG_SolarSystem.vcxproj" Id="a1b2c3d4-1111-4a2b-9c3d-000000000001" />
+</Solution>
